@@ -26,8 +26,8 @@ Days remaining: <span id="countdown" style="font-size:1.3em; color:#6e40c9; font
 ## Recent posts from [freeCodeCamp](https://www.freecodecamp.org/news/)
 🤖 The [`update_readme.py` script](./update_readme.py) and [`update_readme.yml` GitHub Actions workflow](.github/workflows/update_readme.yml) regularly update this list with posts about Python, JavaScript, HTML, CSS, and learning coding.
 
-1. <a href='https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/'>How to Use SQLAlchemy ORM to Work with Databases in Python</a> by Bala Priya C
-2. <a href='https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/'>How to Build a Secure Password Generator with Python</a> by Sameer Qaiser
+1. <a href='https://www.freecodecamp.org/news/localize-react-app-german-i18next/'>How to Localize a React App for German-Speaking Users with i18next</a> by Reetain Raina
+2. <a href='https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/'>How to Use SQLAlchemy ORM to Work with Databases in Python</a> by Bala Priya C
 
 > [!NOTE]
 > This account is maintained by the GitHub Docs team for demonstration purposes.
